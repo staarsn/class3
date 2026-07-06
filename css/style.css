@@ -1,0 +1,63 @@
+.box{
+    background-color: aqua;
+    height: 155px;
+    width: 155px;
+    border-radius: 55px;
+    margin: 25px 0px 0px 15px;
+    text-align: center;
+    padding: 5px 9px;
+    font-size: 17px;
+    
+}
+*{
+    margin: 0;
+    padding: 0;
+}
+.boxtwo{
+     background-color: thistle;
+    height: 155px;
+    width: 155px;
+     border-radius: 55px;
+     margin: 75px 0px 0px 45px;
+      text-align: center;
+    padding: 5px 9px;
+    font-size: 17px;
+
+}
+.boxthree{
+    background-color: aquamarine;
+    height: 155px;
+    width: 155px;
+     border-radius: 55px;
+      margin: 135px 0px 0px 45px;
+       text-align: center;
+    padding: 5px 9px;
+    font-size: 17px;
+
+}
+.banner{
+    background: url(../images/choto.jpg);
+    
+    background-size: contain;
+    background-repeat: no-repeat;
+    background-position: center;
+}
+.overly{
+padding: 450px 0px;
+background:rgba(105, 90, 205, 0.292);
+}
+.overly h1{
+    color: aliceblue;
+    text-align: center;
+    font-size: 55px;
+    text-transform: uppercase;
+}
+.BOX{
+    display: flex;
+    justify-content: space-evenly;
+    
+}
+.overlytwo{
+    padding: 2500px 0px;
+    background-image: linear-gradient(to bottom, #362f4f, #3d316f, #43328f, #4931b0, #4f2ed2, #6736e0, #7d3eee, #9347fc, #b062fa, #c77cfa, #da97fa, #e9b3fb);
+}
